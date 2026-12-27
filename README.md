@@ -2,16 +2,10 @@
 
 Performance marketer for mobile apps: Google App Campaigns, Performance Max and Meta Ads. Based in Mumbai.
 
-I build AI agents with Claude Code that work inside ad accounts. The code is private because it runs on live
-ad account data. This is what the agents do.
+I build AI tools with Claude Code for planning ad campaigns. The code is private because it runs on live ad account data.
 
-**Meta Ads knowledge base.** Every campaign, ad set, ad and video an account has run, pulled read-only and
-stored. The agent reads it before planning a launch, writes a brief, launches only what was asked, and records
-the result.
+**AI media planner for Meta Ads.** Has studied 2,000+ past campaigns and 1,000+ video ads. From a short brief, it plans the audience, budget and creatives, and rules out what has already failed.
 
-**Google Ads live agent.** Reads the accounts live, separates real payments from other conversion events, and
-makes changes (copy campaigns, edit ads, budgets, bids) only on request. Every change is read back and logged.
-
-Rules both follow: read-only by default, one change at a time, every number computed from saved data.
+**Google Ads assistant.** Connects Claude to live Google Ads data to show what to scale, what to stop and what to launch next.
 
 [LinkedIn](https://www.linkedin.com/in/md-zaid-ahmed/) | zaidabc70@gmail.com
